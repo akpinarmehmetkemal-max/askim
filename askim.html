@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Seni Çok Seviyorum 💗</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(#ffe6f0, #fff);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #ff4d88;
+  font-size: 40px;
+  z-index: 2;
+}
+
+/* ÇİÇEKLER */
+.flower {
+  position: absolute;
+  top: -50px;
+  font-size: 24px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+/* KALPLER */
+.heart {
+  position: absolute;
+  font-size: 20px;
+  color: red;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Seni Çok Seviyorum 💗</h1>
+
+<!-- YOUTUBE MÜZİK -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/mpohX_R0f2I?autoplay=1&loop=1&playlist=mpohX_R0f2I"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+<script>
+// 🌸 ÇİÇEKLER
+for (let i = 0; i < 25; i++) {
+  let f = document.createElement("div");
+  f.className = "flower";
+  f.innerHTML = "🌸";
+  f.style.left = Math.random() * 100 + "vw";
+  f.style.fontSize = (20 + Math.random() * 20) + "px";
+  f.style.animationDuration = (4 + Math.random() * 6) + "s";
+  document.body.appendChild(f);
+}
+
+// ❤️ KALPLER
+for (let i = 0; i < 20; i++) {
+  let h = document.createElement("div");
+  h.className = "heart";
+  h.innerHTML = "❤️";
+  h.style.left = Math.random() * 100 + "vw";
+  h.style.animationDuration = (3 + Math.random() * 5) + "s";
+  document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
